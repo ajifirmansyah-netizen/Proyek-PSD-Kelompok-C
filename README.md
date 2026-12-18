@@ -42,29 +42,36 @@ Proyek-PSD-Kelompok-C/
 * `Presentasi/`: gambar hasil visualisasi.
 * `README.md`: informasi dan petunjuk penggunaan proyek.
 
-## Cara menjalankan notebook
+## Petunjuk Menjalankan Notebook di Google Colab
 
-1. Clone repository ke komputer:
+Untuk menjalankan notebook pada proyek ini, pengguna dapat menggunakan Google Colab tanpa perlu menginstal Python atau Jupyter Notebook secara lokal.
 
-```
-git clone https://github.com/username/Proyek-Analisis-Data.git
-```
+Berikut langkah-langkah untuk menjalankan notebook:
 
-2. Masuk ke folder proyek:
+# 1. Buka Repository GitHub
+- Kunjungi repository GitHub proyek PSD Kelompok C.
+- Buka folder File .ipynb/.
+- Pilih notebook yang ingin dijalankan.
 
-```
-cd Proyek-Analisis-Data
-```
+# 2. Buka Notebook di Google Colab
+- Buka Google Colab.
+- Pilih menu File → Open notebook.
+- Pilih tab GitHub.
+- Masukkan URL repository GitHub proyek.
+- Pilih notebook yang ingin dijalankan.
 
-3. Install library yang dibutuhkan:
+# 3. Persiapkan Dataset
+- Pastikan dataset yang digunakan tersedia.
+- Jika dataset disimpan di Google Drive, hubungkan Google Drive dengan Google Colab menggunakan kode berikut:
+ from google.colab import drive
+ drive.mount('/content/drive')
+- Sesuaikan lokasi atau path dataset dengan lokasi penyimpanan dataset.
 
-```
-pip install -r requirements.txt
-```
+# 4. Jalankan Notebook
+- Setelah notebook terbuka di Google Colab, klik menu Runtime → Run all.
+- Tunggu hingga seluruh cell selesai dijalankan.
+- Pastikan tidak terdapat error selama proses eksekusi.
 
-4. Buka `notebook/analisis_data.ipynb` di Jupyter Notebook, atau upload ke Google Colab.
-5. Pastikan dataset ada di folder `data/`, lalu jalankan setiap cell secara berurutan.
-
-## Hasil
-
-Hasil analisis berupa visualisasi data dan kesimpulan dari temuan pada dataset.
+# 5. Lihat Hasil Analisis
+- Hasil setiap tahapan analisis akan ditampilkan pada notebook.
+- Hasil tersebut meliputi eksplorasi data, preprocessing, pemodelan, serta evaluasi model.
